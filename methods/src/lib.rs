@@ -16,18 +16,4 @@
 
 include!(concat!(env!("OUT_DIR"), "/methods.rs"));
 
-pub struct GuestEntry {
-    pub name: &'static str,
-    pub elf: &'static [u8],
-    pub image_id: [u32; 8],
-    pub path: &'static str
-}
-
-pub const GUEST_LIST: &[GuestEntry] = &[
-    GuestEntry {
-        name: "FIBONACCI",
-        elf: FIBONACCI_ELF,
-        image_id: FIBONACCI_ID,
-        path: FIBONACCI_PATH
-    }
-];
+pub mod guest_list;
